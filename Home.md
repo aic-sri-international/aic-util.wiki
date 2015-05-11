@@ -1,0 +1,7 @@
+# Welcome to the aic-util wiki!
+* [[Introduction|Introduction]]
+* For Developers/Contributors
+    * [[Getting Started|Getting Started]]
+    * [[Coding Conventions|Coding Conventions]]
+    * [[Creating a Release|Creating A Release]]
+* [[Acknowledgements|Acknowledgements]]
