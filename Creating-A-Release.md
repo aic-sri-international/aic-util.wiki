@@ -12,8 +12,7 @@
    `mvn -P sonatype-oss-release deploy`
 2. Close the Staged artifacts and then Release them to the Maven Central Repository, by following Releasing to Central section from [the guide for deploying via Nexus](http://central.sonatype.org/pages/ossrh-guide.html) from the [Nexus Server](https://oss.sonatype.org/).
 3. Tag the release under Git.
-4. Create a release page for the released version and add to the release history wiki page (in reverse chronological order).
-5. Ensure the Wiki Pages relating to usage are updated to take into account any changes to the APIs.
+4. Ensure the Wiki Pages relating to usage are updated to take into account any changes to the APIs.
 
 ## Useful Resources
 * [Sonatype/Nexus Open Source Repository](https://oss.sonatype.org/)
