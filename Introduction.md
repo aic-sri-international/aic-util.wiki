@@ -3,12 +3,12 @@ A general purpose Java library, developed at [SRI International's Artificial Int
 
 Main capabilities of the library can be grouped as follows:
 
-* General purpose utility routines for String manipulation, Collections, Error, and Math.
-* Extended Iterator semantics (functional sequences and refiners).
-* Concurrency service for simplifying the branching and merging of computation tasks.
-* Simplified Configuration API.
-* Support for logging of high-level execution traces.
-* Extensions to Guava's functional idioms.
-* Experiment, a library for running experiments and plotting their results.
-* A Gnuplot Java API.
-* A declarative mini-language for generating data matrices according to iterations of parameters.
+* General purpose [[utility routines|General Utility Routines]] for String manipulation, [[Collections|Collections]], Error, and [[Math|Math]].
+* [[Extended Iterator semantics|Extended Iterator Semantics]] ([functional sequences](https://github.com/aic-sri-international/aic-util/blob/master/src/main/java/com/sri/ai/util/functionalsequence/FunctionalSequence.java) and [refiners](https://github.com/aic-sri-international/aic-util/blob/master/src/main/java/com/sri/ai/util/functionalsequence/Refiner.java)).
+* [[Concurrency service|Concurrency]] for simplifying the [branching and merging](https://github.com/aic-sri-international/aic-util/blob/master/src/main/java/com/sri/ai/util/concurrent/BranchAndMerge.java) of computation tasks.
+* Simplified [[Configuration API|Configuration]].
+* Support for [[logging|Logging Execution Traces]] of high-level execution traces.
+* Extensions to [[Guava's functional idioms|Functional Idiom Extensions]].
+* [[Experiment|Experiment Runner]], a library for running experiments and plotting their results.
+* A [[Gnuplot|Gnuplot Java API]] Java API.
+* A declarative [[mini-language|Data Matrices Mini Language]] for generating data matrices according to iterations of parameters.
