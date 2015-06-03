@@ -2,7 +2,7 @@
 The static/global [Branch and Merge](https://github.com/aic-sri-international/aic-util/blob/master/src/main/java/com/sri/ai/util/concurrent/BranchAndMerge.java) service is a general purpose utility for simplifying performing concurrent execution of work that can be split into sub-tasks or into smaller pieces recursively (i.e. similar to [JDK 7's Fork/Join](http://docs.oracle.com/javase/tutorial/essential/concurrency/forkjoin.html) executor service concept but works under JDK 6 and hides the implementation details to a larger degree). The intent is to make calls to the service in your code at appropriate points that can take advantage of concurrency.
 
 ### Basic Example
-```
+```java
 ...
 public class AProgram {
     ...
@@ -46,7 +46,7 @@ public class AProgram {
 
 ### Short Circuiting
 Support for short-circuiting of computation tasks can be achieved by passing a predicate to the the Branch and Merge service when a set of tasks are to be executed. If the predicate returns true (based on the successful completion of a task), all remaining computation tasks will be cancelled and the results calculated so far returned.
-```
+```java
     ...
     public static void doShortCircuitableComputations() {
         ...
