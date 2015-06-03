@@ -7,26 +7,26 @@ Util.|
 in your IDE and then select the appropriate utility routine. The routines available can be grouped as follows (representative routines listed):
 * Error Handling:
 
-    ```
+    ```java
     void fatalError(...)
     void fatalErrorWithoutStack(...)
     ```
 * I/O:
 
-    ```
+    ```java
     String readAll(InputStream ...)
     File createTempFileWithContent(...)
     ```
 * String Manipulation:
 
-    ```
+    ```java
     String join(...)
     List<String> split(...)
     ```
 * Collections:
     * Construction: 
 
-        ```
+        ```java
         List<T> list(T... elements)
         List<T> mapIntoList(...)
         Set<T> set(T... elements)
@@ -36,7 +36,7 @@ in your IDE and then select the appropriate utility routine. The routines availa
         ```
     * Look up and Manipulation:
 
-        ```
+        ```java
         void applyToAll(...)
         Iterator<E> find(...)
         boolean removeAnyTwoMatchingElements(...)
@@ -49,7 +49,7 @@ in your IDE and then select the appropriate utility routine. The routines availa
         ```
 * Logic:
    
-    ```
+    ```java
     Boolean and(...)
     Boolean or(...)
     boolean forAll(...)
@@ -58,7 +58,7 @@ in your IDE and then select the appropriate utility routine. The routines availa
 
 * Math:
 
-    ```
+    ```java
     Number sum...(...)
     Number product...(...)
     Number division...(...)
