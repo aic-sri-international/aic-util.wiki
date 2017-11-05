@@ -15,6 +15,8 @@
 4. Ensure the Wiki Pages relating to usage are updated to take into account any changes to the APIs.
 5. Increment the version number and add -SNAPSHOT back (for example, to "1.3.2-SNAPSHOT") in both aic-util's pom.xml and the "Modules" section of the pom.xml files of the projects using aic-util.
 6. Commit changes to GitHub.
+7. Update the version number on "Latest Maven Information" snippet on the [main page](https://github.com/aic-sri-international/aic-util) (`README.md` file).
+
 
 ## Useful Resources
 * [Sonatype/Nexus Open Source Repository](https://oss.sonatype.org/)
