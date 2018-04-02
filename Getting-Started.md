@@ -41,3 +41,5 @@ _Note_: You will require a GitHub account for these steps to work correctly.
   Hit the `Finish` button.
 * Select the project in the Eclipse `Package Explorer` and bring up the context sensitive menu (right click under Windows) and select `Configure->Convert to Maven Project...`:<br>
    [[images/eigp_8_convert_to_maven_project.png]] <br>
+* Depending on your version of Eclipse, you might get warnings like "Access restriction: (...)". In that case, please follow these [instructions](https://stackoverflow.com/a/2174607/3358488).
+* You may also get some warning about raw types. We should clean those up, but meanwhile you may deactivate them on Window -> Preferences -> Java -> Compiler -> Errors/Warnings -> Generic types -> Usage of raw types -> Ignore.
