@@ -39,7 +39,7 @@ _Note_: You will require a GitHub account for these steps to work correctly.
 * In the `Import Projects` dialog:<br>
   [[images/eigp_7_import_projects.png]] <br>
   Hit the `Finish` button.
-* Select the project in the Eclipse `Package Explorer` and bring up the context sensitive menu (right click under Windows) and select `Configure->Convert to Maven Project...`:<br>
+* This step is about turning your project into a Maven project (which is a project building tool). It may be unnecessary if you are using an Eclipse version whose Import dialog includes a Maven option and you selected that (or left it selected as a default). If not, select the project in the Eclipse `Package Explorer` and bring up the context sensitive menu (right click under Windows) and select `Configure->Convert to Maven Project...`:<br>
    [[images/eigp_8_convert_to_maven_project.png]] <br>
 * Depending on your version of Eclipse, you might get warnings like "Access restriction: (...)". In that case, please follow these [instructions](https://stackoverflow.com/a/2174607/3358488).
 * You may also get some warning about raw types. We should clean those up, but meanwhile you may deactivate them on Window -> Preferences -> Java -> Compiler -> Errors/Warnings -> Generic types -> Usage of raw types -> Ignore.
